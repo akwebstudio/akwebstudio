@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:2563eb&height=190&section=header&text=Ak%20Web%20Studio&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Learning%20%E2%80%A2%20Building%20%E2%80%A2%20Improving&descAlignY=60&descSize=16" width="100%" alt="Ak Web Studio banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123c66,100:1687d5&height=190&section=header&text=AK%20Web%20Studio&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Dream.%20Code.%20Build.&descAlignY=60&descSize=17" width="100%" alt="AK Web Studio banner"/>
 
-### Hey there! 👋 I'm Akash
-**Student Developer · Android & Product Building**
+### Hey, I'm Akash 👋
+**Student Developer · Independent Builder**
 
-Turning everyday problems into useful, simple digital experiences.
+I’m learning by building practical digital products — exploring app development, software and the web.
 
 [![GitHub](https://img.shields.io/badge/GitHub-akwebstudio-181717?style=for-the-badge&logo=github)](https://github.com/akwebstudio)
-[![Projects](https://img.shields.io/badge/Explore-Projects-2563eb?style=for-the-badge&logo=github)](https://github.com/akwebstudio?tab=repositories)
+[![Instagram](https://img.shields.io/badge/Instagram-akwebstudio.in-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/akwebstudio.in/)
 
 </div>
 
@@ -16,52 +16,43 @@ Turning everyday problems into useful, simple digital experiences.
 
 ## 👨‍💻 About me
 
-I'm a student developer who enjoys learning by building real projects. I like exploring how apps work, shaping clean interfaces, and solving practical problems with technology.
+I'm a student developer interested in turning useful ideas into working digital products. I enjoy learning new tools, experimenting with interfaces, and improving projects through testing and iteration.
 
-- 🔭 **Currently building:** [ClipsInc](https://github.com/akwebstudio/ClipBridge) — a cross-device clipboard project for Android.
-- 🌱 **Exploring:** Kotlin, Java, Android development, and modern app UI.
-- 🧩 **Interested in:** Mobile apps, productivity tools, and useful student-focused products.
-- 🎯 **My approach:** Build it, test it, improve it.
+- 🔭 **Building:** [ClipsInc / ClipBridge](https://github.com/akwebstudio/ClipBridge) — a cross-device clipboard project.
+- 📚 **Creating:** [Study Network](https://github.com/akwebstudio/Study-Network) — a student-focused learning platform.
+- 🌱 **Learning and exploring:** Android development, Kotlin, Java, Flutter and Dart.
+- 🎯 **My approach:** Learn by doing. Build, test, improve.
 
-## 🛠️ Tech & tools
+## 🛠️ Technologies & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,git,github&theme=dark" alt="Kotlin, Java, Android Studio, Git and GitHub"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,flutter,dart,html,css,js,git,github&theme=dark" alt="Android Studio, Kotlin, Java, Flutter, Dart, HTML, CSS, JavaScript, Git and GitHub"/>
 
 </div>
 
-## 🚀 Featured project
+## 🚀 Projects
 
-<table>
-<tr>
-<td width="100%">
+### 📋 [ClipsInc / ClipBridge](https://github.com/akwebstudio/ClipBridge)
+A project exploring simple text transfer between paired Android devices, with a focus on making the experience practical and easy to use.
 
-### 📋 [ClipsInc](https://github.com/akwebstudio/ClipBridge)
-**One clipboard. Every device.**
-
-An Android project designed to make text sharing between paired devices simple and secure over a local network.
-
-**Built with:** Kotlin · Jetpack Compose · Android · LAN networking
-
-</td>
-</tr>
-</table>
+### 📚 [Study Network](https://github.com/akwebstudio/Study-Network)
+A student-focused platform concept bringing study resources and useful campus information together.
 
 ## 🤝 Connect
 
+- 📸 **Instagram:** [@akwebstudio.in](https://www.instagram.com/akwebstudio.in/)
+- 💻 **GitHub:** [@akwebstudio](https://github.com/akwebstudio)
+- 📚 **Study Network:** [@thestudynetwork.in](https://www.instagram.com/thestudynetwork.in/)
+
+---
+
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/akwebstudio)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-0f766e?style=for-the-badge&logo=github)](https://github.com/akwebstudio?tab=repositories)
+### Thanks for visiting!
 
-</div>
+*Dream. Code. Build.*
 
-<div align="center">
-
-### Thanks for stopping by! ✨
-*Learning something new and building something useful, every day.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:164e63,100:111827&height=100&section=footer" width="100%" alt="Decorative footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1687d5,50:123c66,100:071426&height=100&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
